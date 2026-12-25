@@ -25,10 +25,10 @@
      * Initialize...
      */
 
-    export var i18n = {
+    export const i18n = {
 	          lang:  {
 			    en: "English",
-			    es: "Espa&ntilde;ol", 
+			    es: "Espa&ntilde;ol",
 			    it: "L'italiano - Google-translate",
 			    kr: "한국어 - Google-translate",
 			    hi: "हिन्दी - Google-translate",
@@ -40,13 +40,13 @@
 			    sv: "Svenska - Google-translate",
 			    de: "Deutsch - Google-translate"
 		         },
-	          eltos: { 
+	          eltos: {
                             // main-screen user interface
-			    gui: {}, 
+			    gui: {},
 			    // configuration dialog
-			    cfg: {}, 
+			    cfg: {},
 			    // examples dialog
-			    examples: {}, 
+			    examples: {},
 			    // states dialog
 			    states: {},
 			    // help dialog
@@ -72,9 +72,9 @@
 
     export function i18n_init ( )
     {
-	for (var l in i18n.lang) 
+	for (const l of Object.keys(i18n.lang))
 	{
-	     for (var e in i18n.eltos) 
+	     for (const e of Object.keys(i18n.eltos))
              {
 	          i18n.eltos[e][l] = {} ;
 	     }
@@ -152,7 +152,7 @@
     {
         var curr_val = get_cfg('ws_idiom') ;
 
-        var o  = " <select name='" + div_name + "' id='" + div_name + "' " + 
+        var o  = " <select name='" + div_name + "' id='" + div_name + "' " +
                  "         class='form-control form-control-sm custom-select'" +
 	         "	   aria-label='idiom for examples and help' " +
 	         "	   onchange=\"var opt = $(this).find('option:selected');" +
@@ -187,7 +187,7 @@
 	         "                      ws.i18n_update_tagsFor('hw', optValue);" +
 	         "		        return true;\"" +
 	         "	     data-native-menu='false'>" ;
-	for (var l in i18n.lang)
+	for (const l of Object.keys(i18n.lang))
 	{
             o += "	<option value='" + l + "'>" + i18n.lang[l] + "</option>" ;
 	}
@@ -200,11 +200,11 @@
     {
         var o = "<div  class=\"container\">" +
                 "<span class=\"row\">" ;
-        for (var key in i18n.lang)
+        for (const key of Object.keys(i18n.lang))
         {
-            o += "<a class=\"btn btn-sm btn-outline-secondary mx-2 my-2 col-auto\" href=\"#\" " + 
-                 "   onclick=\"ws.wepsim_newbie_tour_reload('" + key + "');\">" + 
-                 i18n_get('gui', key, 'Welcome') + 
+            o += "<a class=\"btn btn-sm btn-outline-secondary mx-2 my-2 col-auto\" href=\"#\" " +
+                 "   onclick=\"ws.wepsim_newbie_tour_reload('" + key + "');\">" +
+                 i18n_get('gui', key, 'Welcome') +
                  "</a>" ;
         }
         o += "</span>" +

@@ -37,9 +37,9 @@
  *  LEDM
  */
 
-export var LEDMSR_ID   = 0x3100 ;
-export var LEDMCR_ID   = 0x3104 ;
-export var LEDMDR_ID   = 0x3108 ;
+export const LEDMSR_ID   = 0x3100 ;
+export const LEDMCR_ID   = 0x3104 ;
+export const LEDMDR_ID   = 0x3108 ;
 
 export function io_ldm_base_register ( sim_p )
 {

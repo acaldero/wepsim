@@ -2683,10 +2683,10 @@ export function cpu_ep_register ( sim_p )
 					     operation: function(s_expr)
 							{
 							    // set states/signals to the default state
-							    for (var key in sim_p.states) {
+							    for (const key of Object.keys(sim_p.states )) {
 								 reset_value(sim_p.states[key]) ;
                                                             }
-							    for (var key in  sim_p.signals) {
+							    for (const key of Object.keys(sim_p.signals)) {
 								 reset_value(sim_p.signals[key]) ;
                                                             }
                                                         },

@@ -30,8 +30,8 @@
  *  SCREEN
  */
 
-export var DDR_ID = 0x1000 ;
-export var DSR_ID = 0x1004 ;
+export const DDR_ID = 0x1000 ;
+export const DSR_ID = 0x1004 ;
 
 export function io_screen_base_register ( sim_p )
 {

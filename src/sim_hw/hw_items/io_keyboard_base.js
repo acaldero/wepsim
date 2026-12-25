@@ -29,8 +29,8 @@
  *  KBD - simple keyboard
  */
 
-export var KBDR_ID = 0x0100 ;
-export var KBSR_ID = 0x0104 ;
+export const KBDR_ID = 0x0100 ;
+export const KBSR_ID = 0x0104 ;
 
 export function io_keyboard_base_register ( sim_p )
 {

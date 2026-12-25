@@ -35,9 +35,9 @@
  *  L3D
  */
 
-export var L3DSR_ID   = 0x2100 ;
-export var L3DCR_ID   = 0x2104 ;
-export var L3DDR_ID   = 0x2108 ;
+export const L3DSR_ID   = 0x2100 ;
+export const L3DCR_ID   = 0x2104 ;
+export const L3DDR_ID   = 0x2108 ;
 
 export function io_l3d_base_register ( sim_p )
 {

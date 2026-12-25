@@ -33,10 +33,10 @@
  *  SOUND
  */
 
-export var SDR1_ID = 0x4000 ;
-export var SDR2_ID = 0x4004 ;
-export var SDR3_ID = 0x4008 ;
-export var SSR_ID  = 0x400C ;
+export const SDR1_ID = 0x4000 ;
+export const SDR2_ID = 0x4004 ;
+export const SDR3_ID = 0x4008 ;
+export const SSR_ID  = 0x400C ;
 
 export function io_sound_base_register ( sim_p )
 {

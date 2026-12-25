@@ -53,7 +53,7 @@ export function mem_poc_register ( sim_p )
 
 						  var key = 0 ;
 						  var value = 0 ;
-					          for (var index in sim_p.internal_states.MP)
+					          for (const index of Object.keys(sim_p.internal_states.MP))
 						  {
                                                        value = main_memory_getvalue(sim_p.internal_states.MP,
                                                                                     index) ;

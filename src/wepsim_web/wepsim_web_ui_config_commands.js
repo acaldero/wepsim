@@ -660,7 +660,7 @@
                                        wepsim_config_button_pretoggle_val2('ws_skin_user', 'beta_cache', '14') ;
 		                   },
                       description: "<span data-langkey='Cache'>Cache</span>&nbsp;" +
-                                   "<span class='badge text-bg-secondary py-0 px-1'>beta</span>"
+                                   "<sup><span class='badge text-bg-secondary py-1 px-2'>beta</span></sup>"
                    });
 
     ws_info.config_ui.push({
@@ -709,7 +709,7 @@
                                        wepsim_config_button_pretoggle_val2('ws_skin_user', 'beta_poc', '14') ;
 		                   },
                       description: "<span data-langkey='POC CPU'>POC (proof of concept) CPU</span>&nbsp;" +
-                                   "<span class='badge text-bg-secondary py-0 px-1'>beta</span>"
+                                   "<sup><span class='badge text-bg-secondary py-1 px-2'>beta</span></sup>"
                    });
 
     ws_info.config_ui.push({

@@ -36,7 +36,7 @@
          *  Proof-Of-Concept Processor
          */
 
-        export var poc_def = {
+        export const poc_def = {
                          sim_name:            "Proof-Of-Concept Processor",
                          sim_short_name:      "poc",
                          sim_img_processor:   "repo/hardware/poc/images/processor.svg",

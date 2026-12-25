@@ -85,7 +85,7 @@ export function treatHTMLSequences ( text_with_html )
     var re  = null ;
     var key = null ;
 
-    for (key in html_sequences)
+    for (key of Object.keys(html_sequences))
     {
          re = new RegExp(key, "gi");
          text_with_html = text_with_html.replace(re, html_sequences[key]) ;

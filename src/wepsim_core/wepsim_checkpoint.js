@@ -265,7 +265,7 @@
 
          // fill cells
          var cells = [] ;
-         for (var key in elements)
+         for (const key of Object.keys(elements))
          {
               val = elements[key] ;
               typ = typeof val ;

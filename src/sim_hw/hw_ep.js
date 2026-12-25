@@ -35,7 +35,7 @@
          *  Elemental Processor
          */
 
-        export var ep_def = {
+        export const ep_def = {
                        sim_name:            "Elemental Processor",
                        sim_short_name:      "ep",
                        sim_img_processor:   "repo/hardware/ep/images/processor.svg",

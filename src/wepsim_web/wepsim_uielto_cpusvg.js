@@ -396,9 +396,9 @@
 	    wepsim_svg_update_drawing() ;
 
             // refresh svg (just in case)
-            for (var i in id_arr)
+            for (const i of Object.keys(id_arr))
             {
-                     o = document.getElementById(id_arr[i]) ;
+                 o = document.getElementById(id_arr[i]) ;
                  if (o === null) continue ;
 
 		 wepsim_svg_apply_darkmode(id_arr[i]) ;

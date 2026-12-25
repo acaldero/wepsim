@@ -302,7 +302,7 @@ export function wsasm_prepare_registers ( context, CU_data )
 	   var context_rf_i = null ;
            var assoc_name   = '' ;
 
-           for (let key in CU_data.registers)
+           for (const key of Object.keys(CU_data.registers))
            {
                 cu_data_rf_i = CU_data.registers[key] ;
 
