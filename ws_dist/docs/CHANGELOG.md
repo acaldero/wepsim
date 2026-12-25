@@ -4,6 +4,9 @@
 ## 2.6.0 -> 2.6.1:
 * Main improvements:
   * Minor bugfixes
+* Main external dependencies updated:
+  * Bump fontawesome from 7.2.0  to 7.3.1
+  * Bump jquery      from 3.7.1  to 4.1.0
 
 ## 2.5.0 -> 2.6.0:
 * Main improvements:
@@ -11,6 +14,11 @@
   * Several bugfixes on cache-memory (beta)
 * Main external dependencies updated:
   * Update bootstrap 5.3.8 -> 5.3.9
+
+## 2.5.0 -> 2.5.2:
+* Main improvements:
+  * Minor improvements on load/save dialogs
+  * Minor bugfixes
 
 ## 2.4.2 -> 2.5.0:
 * Main improvements:
