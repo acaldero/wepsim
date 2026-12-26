@@ -38,23 +38,21 @@
     // https://stackoverflow.com/questions/985272/selecting-text-in-an-element-akin-to-highlighting-with-your-mouse
     export function SelectText (element)
     {
-        var doc = document
-            , text = doc.getElementById(element)
-            , range, selection
-        ;
-        if (doc.body.createTextRange)
+        var text = document.getElementById(element)
+
+        if (document.body.createTextRange)
 	{
-            range = document.body.createTextRange();
-            range.moveToElementText(text);
-            range.select();
+            const range = document.body.createTextRange() ;
+            range.moveToElementText(text) ;
+            range.select() ;
         }
 	else if (window.getSelection)
 	{
-            selection = window.getSelection();
-            range = document.createRange();
-            range.selectNodeContents(text);
-            selection.removeAllRanges();
-            selection.addRange(range);
+            const selection = window.getSelection() ;
+            const range     = document.createRange() ;
+            range.selectNodeContents(text) ;
+            selection.removeAllRanges() ;
+            selection.addRange(range) ;
         }
     }
 

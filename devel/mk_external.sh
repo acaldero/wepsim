@@ -47,6 +47,8 @@ wget  --backups=0  -q  -O ./external/jquery.knob.min.js             https://cdnj
 echo " * bootstrap-tokenfield..."
 wget  --backups=0  -q  -O ./external/bootstrap-tokenfield.css       https://cdnjs.cloudflare.com/ajax/libs/bootstrap-tokenfield/0.12.0/css/bootstrap-tokenfield.css
 wget  --backups=0  -q  -O ./external/bootstrap-tokenfield.js        https://cdnjs.cloudflare.com/ajax/libs/bootstrap-tokenfield/0.12.0/bootstrap-tokenfield.min.js
+echo "  ** bootstrap-tokenfield uses jquery.trim() and now it must be String.prototype.trim()"
+
 echo " * annyang.min.js"
 wget  --backups=0  -q  -O ./external/annyang.min.js                 https://cdnjs.cloudflare.com/ajax/libs/annyang/2.6.1/annyang.min.js
 echo " * tone.min.js"

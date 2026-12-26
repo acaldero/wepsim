@@ -21,7 +21,7 @@
 
      import { WORD_BYTES,
               WORD_LENGTH,
-              BYTE_LENGTH }                from "../assembly/datatypes.js";
+              BYTE_LENGTH }                from "./datatypes.js";
      import { base_replaceAll }            from "../../sim_core/sim_core_ctrl.js";
      import { simhw_sim_ctrlStates_get }   from "../../sim_hw/sim_hw_index.js";
      import { wsasm_order2index_startstop,

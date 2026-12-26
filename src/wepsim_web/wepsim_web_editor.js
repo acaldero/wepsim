@@ -35,7 +35,7 @@
      import { sim_change_workspace }      from "./wepsim_web_simulator.js";
 
      import { get_inputfirm,
-              get_inputasm }              from "../wepsim_web/wepsim_web_simulator.js";
+              get_inputasm }              from "./wepsim_web_simulator.js";
 
      import { wepsim_notify_error,
               wepsim_notify_success }     from "../wepsim_core/wepsim_notify.js";

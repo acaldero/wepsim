@@ -21,7 +21,7 @@
 
      import { WORD_BYTES,
               WORD_LENGTH,
-              BYTE_LENGTH }                from "../assembly/datatypes.js";
+              BYTE_LENGTH }                from "./datatypes.js";
      import { main_memory_set }            from "../../sim_core/sim_adt_mainmemory.js";
      import { wsasm_has_datatype_attr,
               wsasm_get_datatype_size }    from "./directives.js";
