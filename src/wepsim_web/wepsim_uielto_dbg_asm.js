@@ -232,7 +232,7 @@
 
                 // prepare hashtable for address to labels...
                 var a2l = {} ;
-                for (l in labels)
+                for (const l of Object.keys(labels))
 		{
                      an = parseInt(labels[l]) ;
                      an = an - (an % WORD_BYTES) ;
@@ -246,7 +246,7 @@
 
                 // prepare hashtable for address to segments...
                 var a2s = {} ;
-                for (l in seg)
+                for (const l of Object.keys(seg))
 		{
                      if (".binary" == l) continue ;
                      laddr = "0x" + seg[l].begin.toString(16) ;
@@ -266,7 +266,7 @@
                 var o = "<center>" +
                         "<table data-role='table' class='table table-sm table-striped table-hover'>" +
                         "<tbody>" ;
-                for (l in mp)
+                for (const l of Object.keys(mp))
                 {
                      // get address and instruction/value
 	             a = parseInt(l) ;
@@ -624,7 +624,7 @@
 
         // execution bar
 
-        export var show_asmdbg_pc_deferred = null;
+        var show_asmdbg_pc_deferred = null;
 
 	export function innershow_asmdbg_pc ( )
 	{
@@ -647,7 +647,7 @@
             return null ;
 	}
 
-        export var old_addr = 0;
+        var old_addr = 0;
 
 	export function fullshow_asmdbg_pc ( )
 	{
@@ -678,7 +678,7 @@
                 }
                 else
                 {
-                     for (var l in curr_mp)
+                     for (const l of Object.keys(curr_mp))
                      {
                           p  = "0x" + l.toString(16) ;
                           o1 = $("#asmdbg" + p + " td") ;
@@ -766,7 +766,7 @@
 
         // current instruction in draw
 
-        export var show_dbg_ir_deferred = null;
+        var show_dbg_ir_deferred = null;
 
 	export function wepsim_show_dbg_ir ( decins )
 	{

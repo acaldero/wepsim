@@ -34,9 +34,9 @@
  *  IO
  */
 
-export var IOSR_ID   = 0x1100 ;
-export var IOCR_ID   = 0x1104 ;
-export var IODR_ID   = 0x1108 ;
+export const IOSR_ID   = 0x1100 ;
+export const IOCR_ID   = 0x1104 ;
+export const IODR_ID   = 0x1108 ;
 
 export function io_clk_base_register ( sim_p )
 {

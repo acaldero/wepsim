@@ -504,7 +504,7 @@
             return true ;
     }
 
-    export var hash_detail2action = {
+    export const hash_detail2action = {
 	    "CLOCK":          function(){ wepsim_execute_microinstruction(); },
 	    "REGISTER_FILE":  function(){ wsweb_set_details_select(11); },
 
@@ -1137,7 +1137,7 @@
 
     // timer
 
-    export var wepsim_updatediv_timer = null ;
+    var wepsim_updatediv_timer = null ;
 
     export function wepsim_updatetime_stop ( )
     {
@@ -1171,7 +1171,7 @@
 
     //  simulator: notify
 
-    export var wsweb_nfbox = null ;
+    var wsweb_nfbox = null ;
 
     export function wsweb_notifyuser_show ( title, message, duration )
     {
@@ -1311,7 +1311,7 @@
 
     // scroll in Div
 
-    export var wsweb_scroll_timer = null;
+    var wsweb_scroll_timer = null;
 
     export function wsweb_scroll_to ( div_id, div_pos )
     {

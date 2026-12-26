@@ -80,7 +80,7 @@
 
                     // build HTML
 		    o1 += ' <div class="btn-group-vertical w-100" role="group" aria-label="Configuration">' ;
-		    for (var e_cfg in e_cfgs)
+		    for (const e_cfg of Object.keys(e_cfgs))
                     {
 			 o1 += '<button type="button" ' +
 			       '    class="text-danger btn border-secondary m-1 btn-block" ' +

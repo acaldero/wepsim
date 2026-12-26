@@ -41,7 +41,7 @@
 	        "<div class='row'>" ;
 
 	var prev_type = "" ;
-	for (var elto in ws_info.breakpoint_icon_list)
+	for (const elto of Object.keys(ws_info.breakpoint_icon_list))
 	{
 		if (ws_info.breakpoint_icon_list[elto].type != prev_type)
 		{

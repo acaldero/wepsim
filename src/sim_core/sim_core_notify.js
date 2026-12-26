@@ -23,7 +23,7 @@
          *  Notifications: public API
          */
 
-        export var simcore_notifications = [] ;
+        var simcore_notifications = [] ;
 
 
         export function simcore_notifications_get ( )

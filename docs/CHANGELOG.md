@@ -1,6 +1,10 @@
 
 # Changelog
 
+## 2.6.1 -> 2.6.2:
+* Main improvements:
+  * Minor bugfixes
+
 ## 2.6.0 -> 2.6.1:
 * Main improvements:
   * Minor bugfixes

@@ -240,8 +240,8 @@
      *  Simulated Hardware: available set
      */
 
-    export var ws_hw_hash = {} ;
-    export var ws_hw_set  = [] ;
+    var ws_hw_hash = {} ;
+    var ws_hw_set  = [] ;
 
     export async function simhw_hwset_init ( )
     {

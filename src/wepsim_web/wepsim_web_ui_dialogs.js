@@ -47,7 +47,7 @@
     // WepSIM Dialog
     //
 
-    export var wsweb_dialogs = {
+    export const wsweb_dialogs = {
 
          /// <assembly - text file> /////////////////////
 
@@ -1353,7 +1353,7 @@
                              if (typeof e_cfgs !== "undefined")
                              {
                                  o1 = '<div class="list-group overflow-y-auto h-100">' ;
-                                 for (var e_cfg in e_cfgs)
+                                 for (const e_cfg of Object.keys(e_cfgs))
                                  {
                                       o1 += '<a  href="#" ' +
                                             '    class="list-group-item list-group-item-action" ' +

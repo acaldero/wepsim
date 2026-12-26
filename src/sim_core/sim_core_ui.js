@@ -359,12 +359,12 @@
 	    var all_signals = simhw_sim_signals() ;
             var one_signals = {} ;
 
-	    for (var key in all_signals) {
+	    for (const key of Object.keys(all_signals)) {
                  if (all_signals[key].value == 0)
 		      update_draw(all_signals[key], all_signals[key].value) ;
                  else one_signals[key] = 1 ;
 	    }
-	    for (var key in one_signals) {
+	    for (const key of Object.keys(one_signals)) {
 		 update_draw(all_signals[key], all_signals[key].value) ;
 	    }
 
