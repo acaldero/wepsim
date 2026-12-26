@@ -35,7 +35,7 @@
          *  RISC-V Processor
          */
 
-        export const rv_def = {
+        var rv_def = {
                          sim_name:            "RISC-V Processor",
                          sim_short_name:      "rv",
                          sim_img_processor:   "repo/hardware/rv/images/processor.svg",

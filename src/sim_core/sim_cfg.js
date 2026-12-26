@@ -367,8 +367,8 @@
      *  Configurations: available set
      */
 
-    export var ws_cfg_hash = {} ;
-    export var ws_cfg_set  = [] ;
+    var ws_cfg_hash = {} ;
+    var ws_cfg_set  = [] ;
 
     export async function cfgset_init ( )
     {

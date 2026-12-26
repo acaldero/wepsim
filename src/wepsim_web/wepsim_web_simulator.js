@@ -301,7 +301,7 @@
     }
 
 
-    export var observer_darkmode = null ;
+    var observer_darkmode = null ;
 
     export function wepsim_keepsync_darkmode ( )
     {

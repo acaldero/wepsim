@@ -24,21 +24,21 @@
      */
 
     // Private data
-    export var ws_records      = [] ;
+    var ws_records      = [] ;
 
-    export const ws_last_played  = 0 ;
-    export const ws_last_toplay  = 0 ;
+    var ws_last_played  = 0 ;
+    var ws_last_toplay  = 0 ;
 
-    export const ws_last_time    = 0 ;
-    export const ws_last_timer   = null ;
+    var ws_last_time    = 0 ;
+    var ws_last_timer   = null ;
 
-    export const ws_is_recording = false ;
-    export const ws_is_playing   = false ;
+    var ws_is_recording = false ;
+    var ws_is_playing   = false ;
 
-    export const ws_record_msg_name = '' ;
-    export const ws_record_msg_obj  = null ;
-    export const ws_record_pb_name  = '' ;
-    export const ws_record_pb_obj   = null ;
+    var ws_record_msg_name = '' ;
+    var ws_record_msg_obj  = null ;
+    var ws_record_pb_name  = '' ;
+    var ws_record_pb_obj   = null ;
 
 
     // Private API

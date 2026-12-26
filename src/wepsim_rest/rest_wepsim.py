@@ -8,7 +8,6 @@ from pydantic     import BaseModel
 from urllib.parse import urlparse
 
 import uvicorn
-import os, sys
 import subprocess, requests
 
 
@@ -23,7 +22,7 @@ def wepsim_helper(cmd_options:str) -> tuple[int, str]:
 
     # Code inspired from https://stackoverflow.com/questions/89228/how-do-i-execute-a-program-or-call-a-system-command
     p = subprocess.Popen(cmd, shell=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
-    ret_val  = p.stdout.readlines()
+    ret_val  = p.stdout.read() # ret_val  = p.stdout.readlines()
     ret_code = p.wait()
 
     # Return status and output
