@@ -692,25 +692,26 @@ if (len(sys.argv) < 2 or len(sys.argv) > 3):
     sys.exit(0)
 
 # + define elements
-L_D     = sys.argv[1] ; # more information: https://www.labnol.org/code/19899-google-translate-languages
+L_DEF   = sys.argv[1] ; # more information: https://www.labnol.org/code/19899-google-translate-languages
 L_COMPO = [ "cfg", "dialogs", "examples", "gui", "help", "states",
             "tour-intro",  "tutorial-simpleusage", "tutorial-welcome", "compiler" ] ;
 
 # + directory
-print("Directory for " + L_D + "...")
-if not os.path.exists(L_D):
-    os.mkdir(L_D) ;
-open(L_D + "/index.html", 'a').close() ;
+print("Directory for " + L_DEF + "...")
+if not os.path.exists(L_DEF):
+    os.mkdir(L_DEF) ;
+open(L_DEF + "/index.html", 'a').close() ;
 
 # + files
 if (len(sys.argv) == 3):
     print("File for " + sys.argv[2] + "...") ;
-    print_content(L_D, sys.argv[2]) ;
+    print_content(L_DEF, sys.argv[2]) ;
     sys.exit(0) ;
 
 for F1 in L_COMPO:
     print("File for " + F1 + "...") ;
-    print_content(L_D, F1) ;
+    print_content(L_DEF, F1) ;
 
 # + the end
 sys.exit(0) ;
+

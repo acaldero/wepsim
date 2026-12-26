@@ -22,7 +22,7 @@ def wepsim_helper(cmd_options:str) -> tuple[int, str]:
     cmd = ws_path + ' ' + cmd_options
 
     # Code inspired from https://stackoverflow.com/questions/89228/how-do-i-execute-a-program-or-call-a-system-command
-    p = subprocess.Popen(cmd, shell=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    p = subprocess.Popen(cmd, shell=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
     ret_val  = p.stdout.readlines()
     ret_code = p.wait()
 
